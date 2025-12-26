@@ -15,7 +15,6 @@ This project implements a robust face detection system using MobileNetV2 SSD (Te
 - Improved accuracy (90-95%) even in dim lighting
 - Detection time < 1.5 seconds per frame
 - Reduced false positives from skin-like backgrounds
-  <img width="1110" height="806" alt="image" src="https://github.com/user-attachments/assets/979d6a08-bf90-4a0b-b397-06f0c0e63459" />
 
 
 
@@ -63,3 +62,4 @@ This project implements a robust face detection system using MobileNetV2 SSD (Te
 - `models/`: Place TensorFlow Lite model and label file here
 - `data/`: Test images/videos
 - `README.md`: Project documentation
+
